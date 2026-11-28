@@ -1,25 +1,32 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Natalie Regodos\\portfolio\\portfolio.csproj": {}
+    "C:\\Users\\Windows 11Pro\\portfolio\\portfolio.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Natalie Regodos\\portfolio\\portfolio.csproj": {
+    "C:\\Users\\Windows 11Pro\\portfolio\\portfolio.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Natalie Regodos\\portfolio\\portfolio.csproj",
+        "projectUniqueName": "C:\\Users\\Windows 11Pro\\portfolio\\portfolio.csproj",
         "projectName": "portfolio",
-        "projectPath": "C:\\Users\\Natalie Regodos\\portfolio\\portfolio.csproj",
-        "packagesPath": "C:\\Users\\Natalie Regodos\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Natalie Regodos\\portfolio\\obj\\",
+        "projectPath": "C:\\Users\\Windows 11Pro\\portfolio\\portfolio.csproj",
+        "packagesPath": "C:\\Users\\Windows 11Pro\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Windows 11Pro\\portfolio\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "C:\\Users\\Natalie Regodos\\AppData\\Roaming\\NuGet\\NuGet.Config"
+          "C:\\Users\\Windows 11Pro\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net11.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+          "C:\\Program Files\\dotnet\\library-packs": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
