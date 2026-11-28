@@ -109,3 +109,4 @@ C:\Users\Natalie Regodos\portfolio\obj\Debug\net11.0\portfolio.pdb
 C:\Users\Natalie Regodos\portfolio\obj\Debug\net11.0\portfolio.genruntimeconfig.cache
 C:\Users\Natalie Regodos\portfolio\obj\Debug\net11.0\ref\portfolio.dll
 C:\Users\Natalie Regodos\portfolio\obj\Debug\net11.0\portfolio.csproj.Up2Date
+C:\Users\Natalie Regodos\portfolio\obj\Debug\net11.0\portfolio.sourcelink.json
